@@ -2,6 +2,8 @@
 
 The mechanical ADE. A person says what a machine should do, their own coding agent designs it in Arc, and they watch it get built.
 
+We build the agents that build the machines that build the world, so that more people get to build and more places get the pump. Its part: anyone can say what a machine should do and watch it get built.
+
 This is the layout. The code is not here yet. The documents describe what we decided to build, so follow them, and change them in the same pull request when a decision changes.
 
 ## Where things are
@@ -25,6 +27,15 @@ This is the layout. The code is not here yet. The documents describe what we dec
 | what the daemon can touch | [docs/daemon.md](docs/daemon.md) |
 | installers | [docs/install.md](docs/install.md) |
 | a version or a release | [docs/release.md](docs/release.md) |
+
+## Around it
+
+| Repository | How it connects |
+| --- | --- |
+| arc | the language its agents write machines in, and the checks |
+| [vellum](https://github.com/Archee-Studio/vellum) | will open and change drawings for it |
+| [gearbox](https://github.com/Archee-Studio/gearbox) | a finished machine to learn from |
+| [homebrew-tap](https://github.com/Archee-Studio/homebrew-tap) | will install it |
 
 ## Rules
 
