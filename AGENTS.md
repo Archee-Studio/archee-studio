@@ -1,0 +1,41 @@
+# archee-studio
+
+The mechanical ADE. A person says what a machine should do, their own coding agent designs it in Arc, and they watch it get built.
+
+This is the layout. The code is not here yet. The documents describe what we decided to build, so follow them, and change them in the same pull request when a decision changes.
+
+## Where things are
+
+| Path | Holds |
+| --- | --- |
+| `apps/cli` | `archee`, the command a person types |
+| `apps/daemon` | `archeed`, which runs the agents, the project, its history and the checks |
+| `apps/web` | the screen: every machine on one floor, one machine up close, and making it |
+| `apps/desktop` | the window around the screen on macOS, Windows and Linux |
+| `apps/mobile` | the machine on a phone |
+| `examples/rocket-engine` | the first machine, a full rocket engine, and the test that runs the whole app |
+| `docs` | how each part works |
+
+## Read before you change
+
+| Changing | Read |
+| --- | --- |
+| how an agent connects | [docs/agents.md](docs/agents.md) |
+| what a project folder holds | [docs/project.md](docs/project.md) |
+| what the daemon can touch | [docs/daemon.md](docs/daemon.md) |
+| installers | [docs/install.md](docs/install.md) |
+| a version or a release | [docs/release.md](docs/release.md) |
+
+## Rules
+
+- The machine is the app. No sidebar, no chat panel, no toolbar.
+- `archee` and `archeed` are Rust. The screen is TypeScript.
+- Shared code stays in the app that owns it until a second app needs it.
+- No comments in code. The reason for something goes in `docs`.
+- A `.gitkeep` leaves with the first real file in its folder.
+- Commits and pull request titles read `type(scope): what changed`, for example `fix(daemon): keep the drawing when an agent stops`.
+- Commits, pull requests and issues credit people only.
+
+## Check
+
+`just check` needs [just](https://just.systems), [Bun](https://bun.sh) and [Rust](https://rustup.rs). It must pass before a pull request.
