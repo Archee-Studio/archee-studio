@@ -33,7 +33,7 @@ This is the layout. The code is not here yet. The documents describe what we dec
 | Repository | How it connects |
 | --- | --- |
 | arc | the language its agents write machines in, and the checks |
-| [vellum](https://github.com/Archee-Studio/vellum) | will open and change drawings for it |
+| [cadaver](https://github.com/Archee-Studio/cadaver) | will open and change drawings for it |
 | [gearbox](https://github.com/Archee-Studio/gearbox) | a finished machine to learn from |
 | [homebrew-tap](https://github.com/Archee-Studio/homebrew-tap) | will install it |
 
