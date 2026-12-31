@@ -49,4 +49,4 @@ This is the layout. The code is not here yet. The documents describe what we dec
 
 ## Check
 
-`just check` needs [just](https://just.systems), [Bun](https://bun.sh) and [Rust](https://rustup.rs). It must pass before a pull request.
+`just check` needs [just](https://just.systems), [Bun](https://bun.sh) and [Rust](https://rustup.rs). It must pass before a pull request. GitHub runs it after the merge, and before that only for a pull request from a fork, once one of us starts it.
