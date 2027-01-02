@@ -1,0 +1,20 @@
+allowed_root = [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CLAUDE.md",
+  "Cargo.lock",
+  "Cargo.toml",
+  "LICENSE",
+  "NOTICE",
+  "README.md",
+  "VERSION",
+  "apps",
+  "bun.lock",
+  "docs",
+  "examples",
+  "justfile",
+  "package.json",
+]
+version_sync = ["Cargo.toml", "package.json"]
