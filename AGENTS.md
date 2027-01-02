@@ -1,6 +1,6 @@
 # archee-studio
 
-The mechanical ADE. A person says what a machine should do, their own coding agent designs it in Arc, and they watch it get built.
+The open source mechanical agent. A person says what a machine should do, their own coding agent designs it in Arc, and they watch it get built.
 
 We build the agents that build the machines that build the world, so that more people get to build and more places get the pump. Its part: anyone can say what a machine should do and watch it get built.
 

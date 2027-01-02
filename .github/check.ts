@@ -4,8 +4,8 @@ import { dirname, join } from "node:path";
 const root = join(import.meta.dir, "..");
 const read = (path: string) => readFileSync(join(root, path), "utf8");
 const allowed = new Set([
-  ".gitattributes", ".github", ".gitignore", "AGENTS.md", "Cargo.lock", "Cargo.toml", "LICENSE", "README.md",
-  "SECURITY.md", "VERSION", "apps", "bun.lock", "docs", "examples", "justfile", "package.json",
+  ".gitattributes", ".github", ".gitignore", "AGENTS.md", "CLAUDE.md", "Cargo.lock", "Cargo.toml", "LICENSE", "NOTICE", "README.md",
+  "VERSION", "apps", "bun.lock", "docs", "examples", "justfile", "package.json",
 ]);
 const problems: string[] = [];
 

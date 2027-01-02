@@ -1,4 +1,4 @@
-<img alt="The mechanical ADE. Three Space Shuttle main engines, seen from below." src=".github/assets/banner.png">
+<img alt="The open source mechanical agent. Three Space Shuttle main engines, seen from below." src=".github/assets/banner.png">
 
 ## Why can agents build an app but not a gearbox?
 
